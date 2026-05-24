@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Solver run control
+STOP_SIM
+
+# Simulation outputs (regenerable)
+1-procs/
+[0-9]*-procs/
+snapshots/
+snapshots_*/
+
+# Generated meshes and backups (regenerate with scripts/generate_case.py)
+mesh/
+mesh12/
+mesh_cylinder/
+*.vtu
+*.vtp
+*.bin
+*.bak
